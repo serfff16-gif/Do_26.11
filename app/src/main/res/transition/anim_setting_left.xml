@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<transitionSet xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Переход использует анимацию anim_left с задержкой 0,5 с -->
+    <transition
+        android:animation="@transition/anim_left"
+        android:delay="0.5" />
+</transitionSet>
